@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Reverse Job Portal</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>Reverse Job Portal</h1>
+
+  <section id="job-seeker-form"><hr>
+    <h2>Post Your Profile</h2>
+    <form id="seekerForm">
+      <input type="text" id="name" placeholder="Your Name" required>
+      <input type="email" id="email" placeholder="Email" required>
+      <input type="text" id="skills" placeholder="Skills (comma separated)" required>
+      <textarea id="pitch" placeholder="Your Pitch" required></textarea>
+      <button type="submit">Post Profile</button>
+    </form>
+  </section>
+
+  <section id="employer-section">
+    <h2>Job Seekers</h2>
+    <input type="text" id="search" placeholder="Search by skill...">
+    <div id="profiles"></div>
+  </section>
+
+  <script src="script.js"></script>
+</body>
+</html>
